@@ -120,6 +120,34 @@ python FakeImageDetect.py
 
 Alternatively, execute the `run.bat` file on Windows if its paths and environment are configured correctly.
 
+## 🖼️ Application Screenshots
+
+The following screenshots demonstrate the dataset, application interface, CNN model generation, image selection, and classification results.
+
+### 1. Dataset Images
+![Dataset Images](screenshots/dataset-images.jpg)
+
+### 2. Main Application Interface
+![Main Application Interface](screenshots/main-application-interface.jpg)
+
+### 3. CNN Model Generated
+![CNN Model Generated](screenshots/cnn-model-generated.jpg)
+
+### 4. Real and Fake Images
+![Real and Fake Images](screenshots/real-and-fake-images.jpg)
+
+### 5. Selecting Test Images
+![Selecting Test Images](screenshots/selecting-test-images.jpg)
+
+### 6. Uploading Test Image
+![Uploading Test Image](screenshots/uploading-test-image.jpg)
+
+### 7. Uploaded Test Image
+![Uploaded Test Image](screenshots/uploaded-test-image.jpg)
+
+### 8. Fake Image Classification Result
+![Fake Image Classification Result](screenshots/fake-image-classification-result.jpg)
+
 ## 📁 Project Components
 
 | File | Description |
