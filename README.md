@@ -16,6 +16,15 @@ The project combines Local Binary Patterns (LBP), Convolutional Neural Networks 
 
 A Tkinter-based graphical user interface allows users to select images from their local system and view the classification results.
 
+## Project Highlights
+
+- Image classification using machine learning and deep learning techniques.
+- Texture feature extraction using Local Binary Patterns.
+- CNN-based image classification.
+- ELM-based classification experiment.
+- Interactive desktop application developed using Tkinter.
+- Image selection and prediction through a graphical interface.
+
 ## Project Objectives
 
 - Identify fake and real images using machine learning techniques.
@@ -236,6 +245,22 @@ The following screenshots demonstrate the dataset, application interface, model 
 | `model.json` | CNN model architecture |
 | `model_weights.h5` | CNN model weights |
 | `run.bat` | Windows execution script |
+
+## Model Evaluation and Limitations
+
+The project explores different approaches to image classification using LBP, CNN, and ELM.
+
+The classification output depends on the dataset, preprocessing steps, and trained model.
+
+For a more comprehensive evaluation, the following metrics can be included after testing:
+
+- Accuracy
+- Precision
+- Recall
+- F1-score
+- Confusion Matrix
+
+**Limitation:** The model's Fake or Real prediction should be treated as an experimental classification result. It does not independently establish whether an image is authentic or manipulated.
 
 ## Learning Outcomes
 
